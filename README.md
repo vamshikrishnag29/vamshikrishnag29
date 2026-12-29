@@ -1,26 +1,14 @@
 <h1 align="center">Vamshi Krishna Gajjelli</h1>
 <p align="center"><b>Data Analyst</b> | SQL, Python, Power BI | Data validation and migration</p>
 <p align="center"><img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"> <img src="https://img.shields.io/badge/Snowflake-29B5E8?style=for-the-badge&logo=snowflake&logoColor=white" alt="Snowflake"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI"> <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"></p>
+<p align="center"><a href="https://www.linkedin.com/in/vamshikrishna-gajjelli-a2135a206"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a></p>
 
 ---
 
 ### About me
 I turn messy business data into numbers people can trust. I write SQL, build reports and dashboards, and check data after a move or a load so nothing goes missing or gets changed by mistake.
 
-```text
-       ___________       vamshi@github ──────────────────────────────
-      /   GOLD    \      Role .......... Data Analyst
-      \___________/      Experience .... Nearly 5 years
-      |  reports  |      Location ...... Georgia, USA
-       ___________       Focus ......... Data migration and validation
-      /  SILVER   \      Reports ....... SQL reports and dashboards
-      \___________/      Languages ..... SQL, Python
-      |clean+typed|      Databases ..... SQL Server, Snowflake*
-       ___________       BI tools ...... Power BI, Excel
-      /  BRONZE   \      Libraries ..... pandas, matplotlib, pytest
-      \___________/      Habit ......... Check every number two ways
-      | raw copy  |      * learning, used in practice projects
-```
+<p align="center"><img src="profile-card.png" width="820" alt="Terminal-style card with a text-art portrait. Role: Data Analyst. Experience: nearly 5 years. Location: Georgia, USA. Languages: SQL, Python. Databases: SQL Server, Snowflake (learning). BI tools: Power BI, Excel. Focus: source-to-target migration checks, SQL reports, dashboards. 7 practice projects with sample data."></p>
 
 ### What I do
 - **Validate data after a migration:** record counts, totals, nulls, duplicates, missing keys
